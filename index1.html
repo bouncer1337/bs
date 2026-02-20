@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handwerksbetrieb | Fenster & Türen Montage</title>
+    <style>
+        :root {
+            --primary: #2c3e50; /* Dunkelblau/Grau für Seriosität */
+            --accent: #e67e22;  /* Orange für Handwerk/Action */
+            --light: #f4f4f4;
+        }
+
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; line-height: 1.6; color: #333; }
+        header { background: var(--primary); color: white; padding: 1rem; position: sticky; top: 0; z-index: 1000; }
+        
+        nav { display: flex; justify-content: space-between; align-items: center; max-width: 1100px; margin: auto; }
+        nav ul { list-style: none; display: flex; gap: 20px; }
+        nav a { color: white; text-decoration: none; font-weight: bold; }
+
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1503708928676-1cb796a0891e?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover; background-position: center; height: 400px;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center;
+        }
+
+        .container { max-width: 1100px; margin: 2rem auto; padding: 0 1rem; }
+        
+        .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 2rem; }
+        .card { border: 1px solid #ddd; border-radius: 8px; overflow: hidden; background: white; transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .card img { width: 100%; height: 200px; object-fit: cover; }
+        .card-content { padding: 1.5rem; }
+
+        .contact-section { background: var(--light); padding: 3rem 0; }
+        form { display: grid; gap: 10px; max-width: 600px; margin: auto; }
+        input, textarea { padding: 10px; border: 1px solid #ccc; border-radius: 4px; width: 100%; }
+        button { background: var(--accent); color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 4px; font-size: 1.1rem; }
+        button:hover { background: #d35400; }
+
+        footer { background: var(--primary); color: white; text-align: center; padding: 2rem 0; margin-top: 2rem; }
+        footer a { color: #bdc3c7; margin: 0 10px; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo"><strong>HANDWERK</strong> Profis</div>
+        <ul>
+            <li><a href="#leistungen">Leistungen</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Fenster & Türen nach Maß</h1>
+    <p>Professionelle Montage & fachgerechte Beratung für Ihr Zuhause.</p>
+    <a href="#kontakt" style="background: var(--accent); padding: 10px 20px; color: white; text-decoration: none; border-radius: 5px; margin-top: 15px;">Jetzt Angebot anfordern</a>
+</section>
+
+<div class="container" id="leistungen">
+    <h2 style="text-align: center;">Unsere Leistungen</h2>
+    <div class="services">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516455590571-18256e5bb9ff?auto=format&fit=crop&w=500&q=80" alt="Moderne Fenster">
+            <div class="card-content">
+                <h3>Fenstermontage</h3>
+                <p>Energieeffiziente Fenster aus Kunststoff, Holz oder Aluminium. Schallschutz inklusive.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1506377585622-bedcbb027afc?auto=format&fit=crop&w=500&q=80" alt="Eingangstür">
+            <div class="card-content">
+                <h3>Türen & Tore</h3>
+                <p>Sichere Haustüren und moderne Innentüren passend zu Ihrem Stil.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="contact-section" id="kontakt">
+    <div class="container">
+        <h2 style="text-align: center;">Kontaktieren Sie uns</h2>
+        <form action="#">
+            <input type="text" placeholder="Ihr Name" required>
+            <input type="email" placeholder="Ihre E-Mail" required>
+            <textarea rows="5" placeholder="Beschreiben Sie Ihr Projekt..." required></textarea>
+            <label><input type="checkbox" required> Ich akzeptiere die Datenschutzerklärung.</label>
+            <button type="submit">Anfrage absenden</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2024 Handwerksbetrieb Fenster & Türen</p>
+    <a href="#impressum">Impressum</a> | <a href="#datenschutz">Datenschutzerklärung</a>
+</footer>
+
+<div class="container" id="impressum" style="margin-top: 50px; font-size: 0.8rem; color: #777;">
+    <hr>
+    <h3>Impressum (Muster)</h3>
+    <p>Vorname Nachname<br>Straße Hausnummer<br>PLZ Ort<br>E-Mail: info@beispiel.de</p>
+    
+    <h3 id="datenschutz">Datenschutzerklärung</h3>
+    <p>Wir verwenden Ihre Daten ausschließlich zur Bearbeitung Ihrer Anfrage. Eine Weitergabe an Dritte erfolgt nicht.</p>
+</div>
+
+</body>
+</html>
